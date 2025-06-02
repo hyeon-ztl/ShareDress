@@ -1,3 +1,5 @@
+
+=======
 # Dependencies
 node_modules/
 **/node_modules/
@@ -36,3 +38,4 @@ lerna-debug.log*
 /build
 /out
 .next/ 
+>>>>>>> .gitignore
