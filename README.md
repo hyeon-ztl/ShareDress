@@ -8,7 +8,12 @@
 <img src="./docs/readme/results-light.svg#gh-light-mode-only" width="100%" alt="추천 완료 전 이탈률 66.4%에서 27.6%로 감소. 비회원 가입 전환율 9.0%에서 21.3%로 상승.">
 <img src="./docs/readme/results-dark.svg#gh-dark-mode-only" width="100%" alt="추천 완료 전 이탈률 66.4%에서 27.6%로 감소. 비회원 가입 전환율 9.0%에서 21.3%로 상승.">
 
-초기 MVP에서 홍보로 유입된 사용자의 가입률은 **4%**에 그쳤습니다. 프로필 공유 기능을 도입해 비회원도 공유 링크로 친구의 옷장을 볼 수 있게 했습니다. 이후에는 옷장 방문이 **코디 추천과 가입**으로 이어지는 흐름을 개선했습니다.
+<h3>출발점 · 비회원에게 옷장 공개</h3>
+
+<img src="./docs/readme/guest-access-light.svg#gh-light-mode-only" width="100%" alt="초기 MVP의 홍보 유입 가입률 4%. 프로필 공유 기능을 도입해 비회원도 링크로 친구의 옷장을 볼 수 있게 개선.">
+<img src="./docs/readme/guest-access-dark.svg#gh-dark-mode-only" width="100%" alt="초기 MVP의 홍보 유입 가입률 4%. 프로필 공유 기능을 도입해 비회원도 링크로 친구의 옷장을 볼 수 있게 개선.">
+
+**다음 과제** · 공유 링크 방문을 코디 추천과 가입으로 연결
 
 <br>
 

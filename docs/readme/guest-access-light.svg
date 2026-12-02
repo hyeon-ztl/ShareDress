@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="132" viewBox="0 0 896 132" role="img" aria-labelledby="title description">
+<title id="title">비회원에게 옷장을 공개한 배경</title>
+<desc id="description">초기 MVP 홍보 유입 가입률 4%. 프로필 공유 기능 도입 후 비회원도 링크로 친구의 옷장을 볼 수 있습니다.</desc>
+<g font-family="Inter, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif">
+  <rect x="1" y="1" width="396" height="130" rx="17" fill="#F4F8FF" stroke="#DCE7F7"/>
+  <rect x="499" y="1" width="396" height="130" rx="17" fill="#F4F8FF" stroke="#DCE7F7"/>
+  <circle cx="448" cy="66" r="23" fill="#E5EFFF"/>
+  <path d="M439 66h18m-6-6 6 6-6 6" fill="none" stroke="#205FC9" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="28" y="49" font-size="17" fill="#4F6077" font-weight="650">초기 MVP</text>
+  <text x="28" y="88" font-size="22" fill="#1C2B41" font-weight="650">홍보 유입 가입률 <tspan fill="#205FC9" font-weight="750">4%</tspan></text>
+  <text x="526" y="49" font-size="17" fill="#4F6077" font-weight="650">프로필 공유 기능 도입</text>
+  <text x="526" y="88" font-size="22" fill="#1C2B41" font-weight="650">비회원도 친구의 옷장 열람</text>
+</g>
+</svg>
