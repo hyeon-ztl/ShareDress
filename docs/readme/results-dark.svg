@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="129" viewBox="0 0 896 129" role="img" aria-labelledby="title">
+<title id="title">코디 추천 화면 개선 성과</title>
+
+<g font-family="Inter, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif">
+<rect x="0.5" y="0.5" width="895" height="128" rx="18" fill="#151F30" stroke="#30435D"/>
+<rect x="18" y="15" width="422" height="99" rx="13" fill="#1A273A" stroke="#30435D"/>
+<text x="38" y="50" font-size="18" fill="#AFBDD1" font-weight="650" >추천 완료 전 이탈률</text>
+<text x="38" y="88" font-size="30" fill="#8FBCFF" font-weight="750" letter-spacing="-.4">66.4% → 27.6%</text>
+<rect x="456" y="15" width="422" height="99" rx="13" fill="#1A273A" stroke="#30435D"/>
+<text x="476" y="50" font-size="18" fill="#AFBDD1" font-weight="650" >비회원 가입 전환율</text>
+<text x="476" y="88" font-size="30" fill="#8FBCFF" font-weight="750" letter-spacing="-.4">9.0% → 21.3%</text>
+</g>
+</svg>

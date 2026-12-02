@@ -1,76 +1,57 @@
-# 🧥 [SHAREDRESS](https://sharedress.co.kr/)
-![스크린샷_2025-05-22_140158](/uploads/068ff19e3dac8e3266ede9861a3dad18/스크린샷_2025-05-22_140158.png)
-> **나의 옷을 쉽게 등록하고, 친구와 함께 패션을 공유하는 서비스**
----
+<img src="./docs/readme/cover-light.svg#gh-light-mode-only" width="100%" alt="ShareDress · 친구와 코디를 주고받는 디지털 옷장">
+<img src="./docs/readme/cover-dark.svg#gh-dark-mode-only" width="100%" alt="ShareDress · 친구와 코디를 주고받는 디지털 옷장">
 
-## 📌 서비스 소개
+옷을 디지털 옷장에 등록하고, 공유 링크로 친구에게 코디를 추천받는 패션 SNS.
 
-SHAREDRESS는 사용자가 직접 보유한 옷을 디지털 옷장에 등록하고, 친구와 함께 코디를 추천하거나 공유할 수 있는 패션 공유 플랫폼입니다.
+<h2>비회원 코디 추천 흐름 개선</h2>
 
-- **옷장 구축**  
-  옷을 사진, 쇼핑몰 구매내역, 라이브러리 검색 등을 통해 간편하게 등록할 수 있습니다.
+<img src="./docs/readme/results-light.svg#gh-light-mode-only" width="100%" alt="추천 완료 전 이탈률 66.4%에서 27.6%로 감소. 비회원 가입 전환율 9.0%에서 21.3%로 상승.">
+<img src="./docs/readme/results-dark.svg#gh-dark-mode-only" width="100%" alt="추천 완료 전 이탈률 66.4%에서 27.6%로 감소. 비회원 가입 전환율 9.0%에서 21.3%로 상승.">
 
-- **AI 기반 자동 등록 기능**  
-  AI가 사진에서 옷의 컬러 분석 및 카테고리 분류를 자동 수행하여 등록을 지원합니다.
+비회원 체험을 열었지만 가입률이 하락했습니다. 퍼널과 인터뷰에서 **추천을 시작하고도 완료하지 못하는 이유**를 찾고, 추천 화면에 사용법 가이드를 추가했습니다.
 
-- **코디 제안 시스템**  
-  친구에게 코디를 추천하거나, 외부 링크로 비회원에게도 코디를 요청할 수 있습니다.
+<br>
 
----
-## 🎥 시연
+<h3>01. 코디 추천을 완료한 뒤 가입 안내</h3>
 
-전체 시연 영상 준비 중
+- **기존** · 공유 링크로 친구의 옷장을 볼 수 있지만, 코디 추천을 누르면 가입부터 안내
+- **변경** · 비회원도 코디를 만들 수 있게 하고, 추천 완료 후 가입 안내
+- **결과** · 가입 전환율 **12.3% → 9.0%** 하락
 
-## 🛠 기술 스택
+<table width="100%">
+  <thead><tr>
+    <th width="50%" align="center">변경 전 · 추천 시작 시 가입</th>
+    <th width="50%" align="center">변경 후 · 추천 완료 후 가입</th>
+  </tr></thead>
+  <tbody><tr>
+    <td align="center"><img src="./docs/readme/signup-before-try.webp" width="285" alt="친구의 옷장에서 코디 추천 버튼을 누르면 바로 가입 안내가 뜨는 시연"></td>
+    <td align="center"><img src="./docs/readme/try-before-signup.webp" width="285" alt="비회원이 먼저 코디를 만들고 완료 후 가입 안내를 받는 시연"></td>
+  </tr></tbody>
+</table>
 
-| 도메인 | 기술 스택 |
-|--------|-----------|
-| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![Zustand](https://img.shields.io/badge/Zustand-EF4444?&style=flat-square) ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?logo=react-query&logoColor=white&style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white&style=flat-square) |
-| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square) ![JPA](https://img.shields.io/badge/JPA-007396?logo=hibernate&logoColor=white&style=flat-square) ![QueryDSL](https://img.shields.io/badge/QueryDSL-000000?style=flat-square) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?logo=mariadb&logoColor=white&style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white&style=flat-square) ![Google OAuth](https://img.shields.io/badge/Google%20OAuth-4285F4?logo=google&logoColor=white&style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?logo=jsonwebtokens&logoColor=white&style=flat-square) |
-| **Infra** | ![AWS EC2](https://img.shields.io/badge/EC2-FF9900?logo=amazon-ec2&logoColor=white&style=flat-square) ![S3](https://img.shields.io/badge/S3-569A31?logo=amazon-s3&logoColor=white&style=flat-square) ![SQS](https://img.shields.io/badge/SQS-FF4154?logo=amazonaws&logoColor=white&style=flat-square) ![GTM](https://img.shields.io/badge/Google%20Tag%20Manager-34A853?logo=googletagmanager&logoColor=white&style=flat-square) ![Sentry](https://img.shields.io/badge/Sentry-362D59?logo=sentry&logoColor=white&style=flat-square) ![FCM](https://img.shields.io/badge/FCM-FFCA28?style=flat-square&logo=firebase) |
-| **AI** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square) ![CLIP](https://img.shields.io/badge/CLIP-111111?style=flat-square) ![rembg](https://img.shields.io/badge/rembg-000000?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white&style=flat-square) ![UNO](https://img.shields.io/badge/UNO-FFB400?style=flat-square) ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?logo=huggingface&logoColor=black&style=flat-square) |
+<br>
 
+<h3>02. 추천을 시작하고도 완료하지 못한 이유 확인</h3>
 
----
+- **퍼널** · `추천 진입 → 추천 완료 → 회원가입`에서 두 구간의 이탈률이 각각 약 70%
+- **판단** · 추천 버튼을 누르고도 완료하지 못한 **진입 → 완료** 구간을 우선 분석
+- **인터뷰** · 아이템을 선택해 코디를 만드는 방법을 몰라 중단
 
-## ⚙️ 개발 환경
+<img src="./docs/readme/funnel-before-light.svg#gh-light-mode-only" width="100%" alt="가이드 추가 전 퍼널. 추천 진입 100%, 추천 완료 33.6%, 회원가입 9.0%.">
+<img src="./docs/readme/funnel-before-dark.svg#gh-dark-mode-only" width="100%" alt="가이드 추가 전 퍼널. 추천 진입 100%, 추천 완료 33.6%, 회원가입 9.0%.">
 
-- **FE IDE**: VS Code 1.98.2  
-- **BE IDE**: IntelliJ IDEA 2024.3  
-- **JVM**: OpenJDK 17  
-- **Database**: MariaDB  
-- **Server**: AWS EC2 (Amazon Linux 2023)
+<br>
 
----
+<h3>03. 추천 화면에 사용법 가이드 추가</h3>
 
-## 🚀 프로젝트 구조
+- **변경** · 추천 화면에 들어오면 아이템을 골라 코디를 만드는 예시 표시
+- **결과** · 추천 완료율 **33.6% → 72.4%** (**+38.8%p**), 가입 전환율 **9.0% → 21.3%**
 
-### Frontend
-...
+<p align="center">
+  <img src="./docs/readme/recommendation-guide.webp" width="340" alt="아이템 선택 방법과 코디 예시를 보여주는 사용법 가이드 시연">
+  <br>
+  <sub>코디 추천 화면 진입 시 보여주는 사용법 가이드</sub>
+</p>
 
-### Backend
-...
-
-### AI
-...
-
----
-
-## 시스템 아키텍처
-...
-
----
-
-## 팀원
-| 김현래 | 박예승 | 안주민 |
-|--------|--------|--------|
-| <img src="https://avatars.githubusercontent.com/u/00000001" width="120"/> | <img src="https://avatars.githubusercontent.com/u/00000002" width="120"/> | <img src="https://avatars.githubusercontent.com/u/00000003" width="120"/> |
-| [@gusto917](https://lab.ssafy.com/gusto917) | [@yspark8538](https://lab.ssafy.com/yspark8538) | [@jumin9774](https://lab.ssafy.com/jumin9774) |
-| FE | FE | FE |
-
-| 이준호 | 김지윤 | 이시우 |
-|--------|--------|--------|
-| <img src="https://avatars.githubusercontent.com/u/00000001" width="120"/> | <img src="https://avatars.githubusercontent.com/u/00000002" width="120"/> | <img src="https://avatars.githubusercontent.com/u/00000003" width="120"/> |
-| [@777joonho](https://lab.ssafy.com/777joonho) | [@jiyun0218](https://lab.ssafy.com/jiyun0218) | [@siwoo4442](https://lab.ssafy.com/siwoo4442) |
-| BE | BE | AI |
-
+<img src="./docs/readme/funnel-after-light.svg#gh-light-mode-only" width="100%" alt="가이드 추가 후 퍼널. 추천 진입 100%, 추천 완료 72.4%, 회원가입 21.3%.">
+<img src="./docs/readme/funnel-after-dark.svg#gh-dark-mode-only" width="100%" alt="가이드 추가 후 퍼널. 추천 진입 100%, 추천 완료 72.4%, 회원가입 21.3%.">

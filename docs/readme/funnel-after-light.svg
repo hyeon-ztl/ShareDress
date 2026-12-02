@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="218" viewBox="0 0 896 218" role="img" aria-labelledby="title">
+<title id="title">가이드 추가 후</title>
+
+<g font-family="Inter, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif">
+<rect x="0.5" y="0.5" width="895" height="217" rx="18" fill="#F7F9FD" stroke="#DDE6F4"/>
+<text x="28" y="40" font-size="20" fill="#182536" font-weight="700" >가이드 추가 후</text>
+<text x="28" y="83" font-size="17" fill="#4F6077" font-weight="550" >추천 진입</text>
+<rect x="156" y="67" width="588" height="16" rx="8" fill="#DAE8FB"/>
+<rect x="156" y="67" width="588.0" height="16" rx="8" fill="#205FC9"/>
+<text x="861" y="83" font-size="20" fill="#205FC9" font-weight="700" text-anchor="end">100%</text>
+<text x="28" y="127" font-size="17" fill="#4F6077" font-weight="550" >추천 완료</text>
+<rect x="156" y="111" width="588" height="16" rx="8" fill="#DAE8FB"/>
+<rect x="156" y="111" width="425.71200000000005" height="16" rx="8" fill="#205FC9"/>
+<text x="861" y="127" font-size="20" fill="#205FC9" font-weight="700" text-anchor="end">72.4%</text>
+<text x="28" y="171" font-size="17" fill="#4F6077" font-weight="550" >회원가입</text>
+<rect x="156" y="155" width="588" height="16" rx="8" fill="#DAE8FB"/>
+<rect x="156" y="155" width="125.244" height="16" rx="8" fill="#205FC9"/>
+<text x="861" y="171" font-size="20" fill="#205FC9" font-weight="700" text-anchor="end">21.3%</text>
+</g>
+</svg>

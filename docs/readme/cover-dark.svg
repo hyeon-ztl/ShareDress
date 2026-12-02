@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="191" viewBox="0 0 896 191" role="img" aria-labelledby="title">
+<title id="title">ShareDress · 친구와 코디를 주고받는 디지털 옷장</title>
+<defs>
+  <linearGradient id="wash" x2="100%" y2="80%"><stop stop-color="#142033"/><stop offset="1" stop-color="#223E67"/></linearGradient>
+  <clipPath id="edge"><rect width="896" height="191" rx="22"/></clipPath>
+</defs>
+<g font-family="Inter, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', sans-serif">
+<rect x="0.5" y="0.5" width="895" height="190" rx="22" fill="url(#wash)" stroke="#30435D"/>
+<g clip-path="url(#edge)">
+<circle cx="754" cy="93" r="103" fill="#2B456C" opacity=".57"/>
+<circle cx="754" cy="93" r="124" fill="none" stroke="#8FBCFF" opacity=".12"/>
+<circle cx="754" cy="93" r="148" fill="none" stroke="#8FBCFF" opacity=".10"/>
+<rect x="716" y="49" width="76" height="83" rx="17" fill="#1A273A" stroke="#30435D"/>
+<path d="M742 80a12 12 0 1 1 19 9l-7 5v6m0 0l-20 13a2 2 0 0 0 1 4h38a2 2 0 0 0 1-4z" fill="none" stroke="#8FBCFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="42" y="91" font-size="46" fill="#F1F5FF" font-weight="750" letter-spacing="-1">ShareDress</text>
+<text x="44" y="132" font-size="20" fill="#AFBDD1" font-weight="550" >친구와 코디를 주고받는 디지털 옷장</text>
+</g>
+</svg>
